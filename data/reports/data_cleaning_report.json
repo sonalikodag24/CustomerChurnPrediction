@@ -1,0 +1,16 @@
+{
+  "source_rows": 7043,
+  "cleaned_rows": 7043,
+  "rows_deleted": 0,
+  "blank_total_charges_found": 11,
+  "blank_total_charges_tenure_values": [
+    0
+  ],
+  "blank_zero_tenure_values_set_to": 0.0,
+  "remaining_missing_values_imputed_with_median": 0.0,
+  "median_total_charges_fallback": 1394.55,
+  "duplicate_customer_ids": 0,
+  "duplicate_rows": 0,
+  "cleaned_output": "C:\\Users\\ADMIN\\Desktop\\CustomerchurnPredictionProject\\data\\processed\\telco_customer_churn_cleaned.csv",
+  "original_output_modified": false
+}

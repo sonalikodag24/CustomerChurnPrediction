@@ -1,0 +1,138 @@
+{
+  "selected_model": "logistic_regression",
+  "model_version": "churnshield-20261210T095521Z",
+  "training_timestamp": "2026-12-10T09:55:21.657438+00:00",
+  "dataset_checksum": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+  "cleaned_dataset_rows": 7043,
+  "training_rows": 5634,
+  "test_rows": 1409,
+  "feature_list": [
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "excluded_features": [
+    "Churn",
+    "SeniorCitizen",
+    "customerID",
+    "gender"
+  ],
+  "fairness_note": "gender and SeniorCitizen were excluded from the operational model to reduce protected-attribute influence.",
+  "target_definition": "Churn=Yes means historical churn.",
+  "model_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.7352732434350603,
+      "precision": 0.5008576329331046,
+      "recall": 0.7807486631016043,
+      "f1_score": 0.6102403343782654,
+      "roc_auc": 0.8407140458291352,
+      "confusion_matrix": [
+        [
+          744,
+          291
+        ],
+        [
+          82,
+          292
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9007263922518159,
+          "recall": 0.7188405797101449,
+          "f1-score": 0.799570123589468,
+          "support": 1035.0
+        },
+        "1": {
+          "precision": 0.5008576329331046,
+          "recall": 0.7807486631016043,
+          "f1-score": 0.6102403343782654,
+          "support": 374.0
+        },
+        "accuracy": 0.7352732434350603,
+        "macro avg": {
+          "precision": 0.7007920125924603,
+          "recall": 0.7497946214058746,
+          "f1-score": 0.7049052289838666,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.7945866364071048,
+          "recall": 0.7352732434350603,
+          "f1-score": 0.7493150908251034,
+          "support": 1409.0
+        }
+      },
+      "cv_roc_auc_mean": 0.8461335318113752,
+      "cv_roc_auc_std": 0.012785503384118867
+    },
+    "random_forest": {
+      "accuracy": 0.7707594038325053,
+      "precision": 0.5508982035928144,
+      "recall": 0.7379679144385026,
+      "f1_score": 0.6308571428571429,
+      "roc_auc": 0.840932341315973,
+      "confusion_matrix": [
+        [
+          810,
+          225
+        ],
+        [
+          98,
+          276
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8920704845814978,
+          "recall": 0.782608695652174,
+          "f1-score": 0.833762223365929,
+          "support": 1035.0
+        },
+        "1": {
+          "precision": 0.5508982035928144,
+          "recall": 0.7379679144385026,
+          "f1-score": 0.6308571428571429,
+          "support": 374.0
+        },
+        "accuracy": 0.7707594038325053,
+        "macro avg": {
+          "precision": 0.7214843440871561,
+          "recall": 0.7602883050453383,
+          "f1-score": 0.7323096831115359,
+          "support": 1409.0
+        },
+        "weighted avg": {
+          "precision": 0.8015109153197748,
+          "recall": 0.7707594038325053,
+          "f1-score": 0.7799038130676422,
+          "support": 1409.0
+        }
+      },
+      "cv_roc_auc_mean": 0.8445567047284144,
+      "cv_roc_auc_std": 0.008979017280847433
+    }
+  },
+  "decision_threshold": 0.5,
+  "selection_criterion": "Highest mean stratified 5-fold ROC-AUC on training data; holdout test metrics were not used for model selection.",
+  "risk_thresholds": {
+    "low": "<0.30",
+    "medium": "0.30-<0.60",
+    "high": ">=0.60"
+  },
+  "model_artifact": "C:\\Users\\ADMIN\\Desktop\\CustomerchurnPredictionProject\\machine_learning\\models\\churn_model.joblib"
+}
